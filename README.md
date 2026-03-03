@@ -41,8 +41,10 @@ Project Structure :
 
 Database Setup:
 1)Open phpMyAdmin
-2)Create a new database (example: student_management)
+2)Create a new database (example: testing)
 3)Create the following tables:
+
+
  users table
 CREATE TABLE students (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -54,6 +56,8 @@ CREATE TABLE students (
     email VARCHAR(80) UNIQUE,
     password varchar(255)
 );
+
+
 users table
 CREATE TABLE users (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -61,6 +65,10 @@ CREATE TABLE users (
     password VARCHAR(255) NOT NULL,
     role ENUM('admin','student') NOT NULL
 );
+
+
+
+
 
 Configuration :
 
